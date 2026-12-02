@@ -1,9 +1,9 @@
 theme: jekyll-theme-minimal
-title: Chicago : A city that you bike
+title: "Chicago : A city that you bike"
 description: A template website for ADA
-show_downloads: True
+show_downloads: true
 navigation:
   - title: Home
     url: /
   - title: readme
-    url: README
+    url: /README.html
